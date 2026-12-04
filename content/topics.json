@@ -1,0 +1,156 @@
+{
+ "channel": "buyer-math",
+ "rules": "Beginner how-to video. Calm, plain, honest. No medical claims; for health topics advise asking a doctor or pharmacist. No invented stats, prices or brand claims. No Shorts. Affiliate link only if a real owned page fits; otherwise none.",
+ "topics": [
+  {
+   "id": 1,
+   "title": "What is unit price and how to find it",
+   "status": "pending"
+  },
+  {
+   "id": 2,
+   "title": "Price per ounce vs price per pound",
+   "status": "pending"
+  },
+  {
+   "id": 3,
+   "title": "Is the bulk size really cheaper",
+   "status": "pending"
+  },
+  {
+   "id": 4,
+   "title": "How to compare two different pack sizes",
+   "status": "pending"
+  },
+  {
+   "id": 5,
+   "title": "How to read a shelf price tag",
+   "status": "pending"
+  },
+  {
+   "id": 6,
+   "title": "Coupon vs sale: which saves more",
+   "status": "pending"
+  },
+  {
+   "id": 7,
+   "title": "How to work out cost per use",
+   "status": "pending"
+  },
+  {
+   "id": 8,
+   "title": "How to calculate cost per serving",
+   "status": "pending"
+  },
+  {
+   "id": 9,
+   "title": "Subscription cost over one year",
+   "status": "pending"
+  },
+  {
+   "id": 10,
+   "title": "Buy one get one free: when it is actually a deal",
+   "status": "pending"
+  },
+  {
+   "id": 11,
+   "title": "Percent off math in your head",
+   "status": "pending"
+  },
+  {
+   "id": 12,
+   "title": "How to compare store brand vs name brand fairly",
+   "status": "pending"
+  },
+  {
+   "id": 13,
+   "title": "How shrinkflation changes unit price",
+   "status": "pending"
+  },
+  {
+   "id": 14,
+   "title": "How to calculate cost per wash for detergent",
+   "status": "pending"
+  },
+  {
+   "id": 15,
+   "title": "Is the bigger bottle worth it",
+   "status": "pending"
+  },
+  {
+   "id": 16,
+   "title": "How to compare phone plans by real monthly cost",
+   "status": "pending"
+  },
+  {
+   "id": 17,
+   "title": "Cost per mile for gas vs electric basics",
+   "status": "pending"
+  },
+  {
+   "id": 18,
+   "title": "How to compare warranties by cost",
+   "status": "pending"
+  },
+  {
+   "id": 19,
+   "title": "What is a good price per roll for paper towels",
+   "status": "pending"
+  },
+  {
+   "id": 20,
+   "title": "How to compare batteries by cost per hour",
+   "status": "pending"
+  },
+  {
+   "id": 21,
+   "title": "Cost per day of a coffee habit",
+   "status": "pending"
+  },
+  {
+   "id": 22,
+   "title": "How to check a discount is real",
+   "status": "pending"
+  },
+  {
+   "id": 23,
+   "title": "How to add shipping into the price",
+   "status": "pending"
+  },
+  {
+   "id": 24,
+   "title": "How tax and tip change the final price",
+   "status": "pending"
+  },
+  {
+   "id": 25,
+   "title": "How to compare restaurant vs home meal cost",
+   "status": "pending"
+  },
+  {
+   "id": 26,
+   "title": "Is the multipack cheaper per item",
+   "status": "pending"
+  },
+  {
+   "id": 27,
+   "title": "How to make a price comparison table",
+   "status": "pending"
+  },
+  {
+   "id": 28,
+   "title": "How to use a calculator for unit prices",
+   "status": "pending"
+  },
+  {
+   "id": 29,
+   "title": "Why the lowest sticker price is not always cheapest",
+   "status": "pending"
+  },
+  {
+   "id": 30,
+   "title": "How to track prices of what you buy often",
+   "status": "pending"
+  }
+ ]
+}
