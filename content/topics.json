@@ -35,7 +35,8 @@
   {
    "id": 6,
    "title": "Coupon vs sale: which saves more",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-05T13:38:35Z"
   },
   {
    "id": 7,
