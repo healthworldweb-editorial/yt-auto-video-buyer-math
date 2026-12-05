@@ -29,7 +29,8 @@
   {
    "id": 5,
    "title": "How to read a shelf price tag",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-05T07:45:16Z"
   },
   {
    "id": 6,
@@ -155,6 +156,78 @@
    "id": 30,
    "title": "How to track prices of what you buy often",
    "status": "pending"
+  },
+  {
+   "id": 31,
+   "title": "How to compare unit prices across different stores",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 32,
+   "title": "How to check the real cost of free shipping offers",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 33,
+   "title": "How to factor clearance markdowns into your budget",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 34,
+   "title": "How to compare price per load for dish soap",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 35,
+   "title": "How to read unit prices on online grocery orders",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 36,
+   "title": "How to calculate the true cost of utility bundles",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 37,
+   "title": "How to compare cost per sheet for facial tissue",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 38,
+   "title": "How to check if a multi-buy promotion saves money",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 39,
+   "title": "How to calculate cost per square foot for flooring",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 40,
+   "title": "How to compare rental car insurance daily rates",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 41,
+   "title": "How to check cost per ounce for ground coffee",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 42,
+   "title": "How to calculate annual cost for streaming services",
+   "status": "pending",
+   "links": false
   }
  ]
 }
