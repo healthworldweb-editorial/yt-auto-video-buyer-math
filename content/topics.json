@@ -41,7 +41,8 @@
   {
    "id": 7,
    "title": "How to work out cost per use",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-05T19:25:50Z"
   },
   {
    "id": 8,
