@@ -59,7 +59,8 @@
   {
    "id": 10,
    "title": "Buy one get one free: when it is actually a deal",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-06T19:26:19Z"
   },
   {
    "id": 11,
