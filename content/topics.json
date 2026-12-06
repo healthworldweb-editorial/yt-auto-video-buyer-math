@@ -47,7 +47,8 @@
   {
    "id": 8,
    "title": "How to calculate cost per serving",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-06T07:45:34Z"
   },
   {
    "id": 9,
