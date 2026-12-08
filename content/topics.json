@@ -89,7 +89,8 @@
   {
    "id": 15,
    "title": "Is the bigger bottle worth it",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-08T13:47:26Z"
   },
   {
    "id": 16,
@@ -235,6 +236,66 @@
   {
    "id": 42,
    "title": "How to calculate annual cost for streaming services",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 43,
+   "title": "How to compare cost per diaper for babies",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 44,
+   "title": "How to check cost per ounce for peanut butter",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 45,
+   "title": "How to compare cost per roll for aluminum foil",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 46,
+   "title": "How to check cost per quart for motor oil",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 47,
+   "title": "How to calculate cost per box for pasta",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 48,
+   "title": "How to compare cost per slice for sandwich bread",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 49,
+   "title": "How to calculate cost per ounce for olive oil",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 50,
+   "title": "How to check cost per pound for fresh apples",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 51,
+   "title": "How to compare cost per cup for breakfast cereal",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 52,
+   "title": "How to check cost per flush for toilet cleaner",
    "status": "pending",
    "links": false
   }
