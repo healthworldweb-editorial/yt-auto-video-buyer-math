@@ -83,7 +83,8 @@
   {
    "id": 14,
    "title": "How to calculate cost per wash for detergent",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-08T07:53:31Z"
   },
   {
    "id": 15,
