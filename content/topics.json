@@ -101,7 +101,8 @@
   {
    "id": 17,
    "title": "Cost per mile for gas vs electric basics",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-09T08:28:16Z"
   },
   {
    "id": 18,
