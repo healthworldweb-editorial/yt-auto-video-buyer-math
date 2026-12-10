@@ -119,7 +119,8 @@
   {
    "id": 20,
    "title": "How to compare batteries by cost per hour",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-10T08:41:46Z"
   },
   {
    "id": 21,
