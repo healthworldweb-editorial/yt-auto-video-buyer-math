@@ -131,7 +131,8 @@
   {
    "id": 22,
    "title": "How to check a discount is real",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-10T19:59:46Z"
   },
   {
    "id": 23,
