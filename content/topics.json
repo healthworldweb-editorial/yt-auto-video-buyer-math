@@ -125,7 +125,8 @@
   {
    "id": 21,
    "title": "Cost per day of a coffee habit",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-10T14:24:39Z"
   },
   {
    "id": 22,
