@@ -149,7 +149,8 @@
   {
    "id": 25,
    "title": "How to compare restaurant vs home meal cost",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-11T19:56:48Z"
   },
   {
    "id": 26,
