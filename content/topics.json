@@ -143,7 +143,8 @@
   {
    "id": 24,
    "title": "How tax and tip change the final price",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-11T14:10:11Z"
   },
   {
    "id": 25,
@@ -304,6 +305,48 @@
   {
    "id": 52,
    "title": "How to check cost per flush for toilet cleaner",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 53,
+   "title": "How to compare cost per sheet for paper napkins",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 54,
+   "title": "How to compare cost per ounce for maple syrup",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 55,
+   "title": "How to check cost per pound for dry dog food",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 56,
+   "title": "How to compare cost per cup for frozen vegetables",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 57,
+   "title": "How to compare cost per tablet for dishwasher detergent",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 58,
+   "title": "How to calculate cost per ounce for laundry scent boosters",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 59,
+   "title": "How to compare cost per pod for coffee makers",
    "status": "pending",
    "links": false
   }
