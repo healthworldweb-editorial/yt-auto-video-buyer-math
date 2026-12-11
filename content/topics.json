@@ -137,7 +137,8 @@
   {
    "id": 23,
    "title": "How to add shipping into the price",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-11T08:25:19Z"
   },
   {
    "id": 24,
