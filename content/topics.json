@@ -155,7 +155,8 @@
   {
    "id": 26,
    "title": "Is the multipack cheaper per item",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-12T08:10:49Z"
   },
   {
    "id": 27,
