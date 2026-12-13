@@ -185,8 +185,9 @@
   {
    "id": 31,
    "title": "How to compare unit prices across different stores",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-13T19:43:59Z"
   },
   {
    "id": 32,
@@ -353,6 +354,30 @@
   {
    "id": 59,
    "title": "How to compare cost per pod for coffee makers",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 60,
+   "title": "How to compare cost per scoop for protein powder",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 61,
+   "title": "How to compare cost per bag for green tea",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 62,
+   "title": "How to compare cost per tablet for multi vitamins",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 63,
+   "title": "How to calculate cost per pack for chewing gum",
    "status": "pending",
    "links": false
   }
