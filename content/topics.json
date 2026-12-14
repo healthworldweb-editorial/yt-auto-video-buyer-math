@@ -206,8 +206,9 @@
   {
    "id": 34,
    "title": "How to compare price per load for dish soap",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-14T19:52:53Z"
   },
   {
    "id": 35,
