@@ -192,8 +192,9 @@
   {
    "id": 32,
    "title": "How to check the real cost of free shipping offers",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-14T09:02:58Z"
   },
   {
    "id": 33,
