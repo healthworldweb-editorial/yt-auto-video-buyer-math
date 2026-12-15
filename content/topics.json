@@ -227,8 +227,9 @@
   {
    "id": 37,
    "title": "How to compare cost per sheet for facial tissue",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-15T19:55:05Z"
   },
   {
    "id": 38,
