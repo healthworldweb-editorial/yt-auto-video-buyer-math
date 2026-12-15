@@ -213,8 +213,9 @@
   {
    "id": 35,
    "title": "How to read unit prices on online grocery orders",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-15T08:32:26Z"
   },
   {
    "id": 36,
@@ -381,6 +382,36 @@
   {
    "id": 63,
    "title": "How to calculate cost per pack for chewing gum",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 64,
+   "title": "How to compare cost per capsule for fiber supplements",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 65,
+   "title": "How to check cost per foot for plastic wrap",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 66,
+   "title": "How to check cost per loaf for gluten-free bread",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 67,
+   "title": "How to compare cost per bottle for sparkling water",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 68,
+   "title": "How to compare cost per pod for single-use detergent",
    "status": "pending",
    "links": false
   }
