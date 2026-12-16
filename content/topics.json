@@ -234,8 +234,9 @@
   {
    "id": 38,
    "title": "How to check if a multi-buy promotion saves money",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-16T07:30:50Z"
   },
   {
    "id": 39,
