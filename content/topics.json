@@ -241,8 +241,9 @@
   {
    "id": 39,
    "title": "How to calculate cost per square foot for flooring",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-16T13:28:57Z"
   },
   {
    "id": 40,
