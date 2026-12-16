@@ -248,8 +248,9 @@
   {
    "id": 40,
    "title": "How to compare rental car insurance daily rates",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-16T19:10:54Z"
   },
   {
    "id": 41,
