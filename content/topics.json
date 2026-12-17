@@ -255,8 +255,9 @@
   {
    "id": 41,
    "title": "How to check cost per ounce for ground coffee",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-17T07:32:38Z"
   },
   {
    "id": 42,
