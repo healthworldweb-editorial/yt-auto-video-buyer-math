@@ -262,8 +262,9 @@
   {
    "id": 42,
    "title": "How to calculate annual cost for streaming services",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-17T13:29:50Z"
   },
   {
    "id": 43,
@@ -418,6 +419,18 @@
   {
    "id": 68,
    "title": "How to compare cost per pod for single-use detergent",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 69,
+   "title": "How to calculate cost per gram for kitchen spices",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 70,
+   "title": "How to compare cost per count for cotton swabs",
    "status": "pending",
    "links": false
   }
