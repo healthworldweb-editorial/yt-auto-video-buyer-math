@@ -269,8 +269,9 @@
   {
    "id": 43,
    "title": "How to compare cost per diaper for babies",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-17T19:14:37Z"
   },
   {
    "id": 44,
@@ -431,6 +432,12 @@
   {
    "id": 70,
    "title": "How to compare cost per count for cotton swabs",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 71,
+   "title": "How to calculate cost per pound for cheddar cheese",
    "status": "pending",
    "links": false
   }
