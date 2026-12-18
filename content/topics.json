@@ -290,8 +290,9 @@
   {
    "id": 46,
    "title": "How to check cost per quart for motor oil",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-18T19:16:09Z"
   },
   {
    "id": 47,
@@ -440,6 +441,30 @@
   {
    "id": 71,
    "title": "How to calculate cost per pound for cheddar cheese",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 72,
+   "title": "How to compare cost per stick for deodorant",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 73,
+   "title": "How to check cost per bulb for light bulbs",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 74,
+   "title": "How to compare cost per foot for electrical wire",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 75,
+   "title": "How to check cost per sheet for baking paper",
    "status": "pending",
    "links": false
   }
