@@ -283,8 +283,9 @@
   {
    "id": 45,
    "title": "How to compare cost per roll for aluminum foil",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-18T13:24:39Z"
   },
   {
    "id": 46,
