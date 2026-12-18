@@ -276,8 +276,9 @@
   {
    "id": 44,
    "title": "How to check cost per ounce for peanut butter",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-18T07:37:12Z"
   },
   {
    "id": 45,
