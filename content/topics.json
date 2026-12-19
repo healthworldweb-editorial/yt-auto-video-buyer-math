@@ -297,8 +297,9 @@
   {
    "id": 47,
    "title": "How to calculate cost per box for pasta",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-19T07:22:06Z"
   },
   {
    "id": 48,
@@ -465,6 +466,12 @@
   {
    "id": 75,
    "title": "How to check cost per sheet for baking paper",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 76,
+   "title": "How to compare cost per count for disinfecting wipes",
    "status": "pending",
    "links": false
   }
