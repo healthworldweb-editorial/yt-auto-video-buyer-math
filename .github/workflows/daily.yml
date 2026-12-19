@@ -21,7 +21,12 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 refresh_topics.py
+      - name: Record pre-producer backup baseline
+        id: backup_baseline
+        continue-on-error: true
+        run: python3 backup_guard.py before
       - name: Make and upload how-to video
+        id: produce
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
@@ -35,6 +40,13 @@ jobs:
           BUFFER_DAYS: ${{ vars.BUFFER_DAYS || '3' }}
           PUBLISH_AT_MINUTES: ${{ vars.PUBLISH_AT_MINUTES || '' }}
         run: python3 make_video.py
+      - name: Bind backup receipt to this successful producer attempt
+        id: backup_receipt
+        if: ${{ !cancelled() && steps.backup_baseline.outcome == 'success' && steps.produce.outcome == 'success' }}
+        continue-on-error: true
+        env:
+          PRODUCER_OUTCOME: ${{ steps.produce.outcome }}
+        run: python3 backup_guard.py issue
       - name: Save rotation state (keeps schedule alive)
         run: |
           git config user.name "yt-auto-video"
@@ -43,13 +55,14 @@ jobs:
           git commit -m "state: $(date -u +%F_%H%M)" || echo "no state change"
           git push || echo "push failed (non-fatal)"
       - name: Backup video to GitHub release (for TeraBox sweep)
-        if: always()
+        if: ${{ !cancelled() && steps.produce.outcome == 'success' && steps.backup_receipt.outcome == 'success' }}
         continue-on-error: true
         env:
+          PRODUCER_OUTCOME: ${{ steps.produce.outcome }}
           GH_TOKEN: ${{ github.token }}
         run: |
           [ -f out/video.mp4 ] || { echo "no video, skip backup"; exit 0; }
-          VID=$(python3 -c "import json;print(json.load(open('content/state.json'))['last']['video'].rsplit('/',1)[-1])")
+          VID=$(python3 backup_guard.py verify)
           [ -n "$VID" ] || exit 0
           ffmpeg -y -loglevel error -ss 2 -i out/video.mp4 -frames:v 1 out/thumb.jpg || true
           python3 - <<'PY'
@@ -61,13 +74,14 @@ jobs:
           FILES="out/video.mp4 out/spec.json"; [ -f out/thumb.jpg ] && FILES="$FILES out/thumb.jpg"
           gh release create "v-$VID" $FILES --title "$VID" --notes "Backup of https://youtu.be/$VID" || gh release upload "v-$VID" $FILES --clobber
       - name: Mirror video to public backup repo (fetchable by backup agent)
-        if: always()
+        if: ${{ !cancelled() && steps.produce.outcome == 'success' && steps.backup_receipt.outcome == 'success' }}
         continue-on-error: true
         env:
+          PRODUCER_OUTCOME: ${{ steps.produce.outcome }}
           GH_TOKEN: ${{ secrets.MIRROR_TOKEN }}
         run: |
           [ -f out/video.mp4 ] || { echo "no video, skip mirror"; exit 0; }
-          VID=$(python3 -c "import json;print(json.load(open('content/state.json'))['last']['video'].rsplit('/',1)[-1])")
+          VID=$(python3 backup_guard.py verify)
           [ -n "$VID" ] || exit 0
           FILES="out/video.mp4 out/spec.json"; [ -f out/thumb.jpg ] && FILES="$FILES out/thumb.jpg"
           TAG="${GITHUB_REPOSITORY#*/}--$VID"
